@@ -1,1 +1,1 @@
-https://github.com/EricSpencer00/palindrome-sentence-generator/commit/18cc069182206a55085c8822528c4f2108323b36
+https://github.com/EricSpencer00/llm-jump/commit/239620ca598bfcbca7b3f8b10678709982132258
