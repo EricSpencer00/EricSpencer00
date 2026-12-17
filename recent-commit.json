@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "label": "Latest Commit",
-  "message": "earthcraft | Phone nav: keep 44 px touch targets while wrapping",
+  "message": "earthcraft | Regional workers: retry remote raster reads GDAL r...",
   "color": "0A66C2",
   "namedLogo": "github",
   "logoColor": "white",
