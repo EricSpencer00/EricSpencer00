@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "label": "Latest Commit",
-  "message": "earthcraft | 3D viewer: size the canvas to its box again (sharp...",
+  "message": "Resilient | docs: drop the worked FFI binding section",
   "color": "0A66C2",
   "namedLogo": "github",
   "logoColor": "white",
