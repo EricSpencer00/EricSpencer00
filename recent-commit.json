@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "label": "Latest Commit",
-  "message": "earthcraft | Regional workers: retry remote raster reads GDAL r...",
+  "message": "earthcraft | 3D viewer: size the canvas to its box again (sharp...",
   "color": "0A66C2",
   "namedLogo": "github",
   "logoColor": "white",
